@@ -1,4 +1,4 @@
-<img src="assets/banner-dev-dark.svg" alt="Florent — Web developer engineer, France" width="100%">
+<img src="assets/banner-dev-dark.svg" alt="Florent — Software Engineer, France" width="100%">
 
 <p align="center">
   <a href="https://flrntvl.dev">flrntvl.dev</a>

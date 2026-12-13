@@ -1,4 +1,7 @@
-<img src="assets/banner-dev-dark.svg" alt="Florent — Software Engineer, France" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dev-dark.svg">
+  <img src="assets/banner-dev-light.svg" alt="Florent — Software Engineer, France" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://flrntvl.dev">flrntvl.dev</a>
@@ -10,22 +13,23 @@
 
 <br>
 
-I build web applications with Symfony, Laravel and React, and I'm
-curious about how AI agents are changing the way we write software.
+I'm a software engineer. Most of my work is on web applications with
+Symfony, Laravel and React, but I like building all kinds of software:
+developer tools, side projects, and lately things for AI agents.
 
-I see code as a craft. Whether I write it by hand or with an AI agent,
-the standards don't change: readable, testable, well-structured.
+I see software as a craft. Whether the code comes from me or from an AI
+agent, I own it, and the standards don't change: readable, testable,
+well-structured.
+
+### Projects
+
+- 🐾 **[Agent Pets](https://pets.flrntvl.dev)** — tiny animated companions for AI coding agents · [source](https://github.com/flrntvl/agent-pets)
+- 🌐 **[flrntvl.dev](https://flrntvl.dev)** — my website and dev blog, built with Astro · [source](https://github.com/flrntvl/flrntvl.github.io)
 
 ### Currently exploring
 
-- 🤖 **Agentic coding** — how AI agents change the way we build software
+- 🤖 **Agentic coding** — designing workflows where agents write the code and I steer
 - 🧩 **Domain-Driven Design** — modeling the business before the database
 - 🧪 **Test-Driven Development** — letting tests shape the design
-- 🏗️ **Web architecture** — keeping applications easy to change
-- 📱 **Mobile** — a few app ideas, still on paper
-
-<br>
-
-<p align="center">
-  <img src="https://img.shields.io/github/last-commit/flrntvl/flrntvl?path=README.md&label=last%20updated&style=flat-square&color=555" alt="Last updated">
-</p>
+- 🏗️ **Software architecture** — keeping applications easy to change
+- 📡 **Systems & networks** — system architecture, networking and what runs under the hood

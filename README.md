@@ -33,3 +33,13 @@ well-structured.
 - 🧪 **Test-Driven Development** — letting tests shape the design
 - 🏗️ **Software architecture** — keeping applications easy to change
 - 📡 **Systems & networks** — system architecture, networking and what runs under the hood
+
+### Coding challenges
+
+I enjoy using platforms like Codewars, HackerRank and LeetCode. Solving
+short challenges is a great way to keep my algorithmic and problem-solving
+skills sharp.
+
+<a href="https://www.codewars.com/users/flrntvl"><img src="https://www.codewars.com/users/flrntvl/badges/small" alt="Codewars profile of flrntvl" height="20"></a>
+&nbsp;
+<a href="https://www.hackerrank.com/profile/flrntvl"><img src="https://img.shields.io/badge/HackerRank-flrntvl-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank profile of flrntvl" height="20"></a>

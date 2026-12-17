@@ -13,13 +13,9 @@
 
 <br>
 
-I'm a software engineer. Most of my work is on web applications with
-Symfony, Laravel and React, but I like building all kinds of software:
-developer tools, side projects, and lately things for AI agents.
+I'm a software engineer. Most of my work is on web applications with Symfony, Laravel and React, but I like building all kinds of software: developer tools, side projects, and lately things for AI agents.
 
-I see software as a craft. Whether the code comes from me or from an AI
-agent, I own it, and the standards don't change: readable, testable,
-well-structured.
+I see software as a craft. Whether the code comes from me or from an AI agent, I own it, and the standards don't change: readable, testable, well-structured.
 
 ### Projects
 
@@ -36,10 +32,10 @@ well-structured.
 
 ### Coding challenges
 
-I enjoy using platforms like Codewars, HackerRank and LeetCode. Solving
-short challenges is a great way to keep my algorithmic and problem-solving
-skills sharp.
+I enjoy using platforms like Exercism, Codewars and HackerRank. Solving short challenges is a great way to keep my algorithmic and problem-solving skills sharp.
 
+<a href="https://exercism.org/profiles/flrntvl"><img src="https://img.shields.io/badge/Exercism-flrntvl-009CAB?style=flat-square&logo=exercism&logoColor=white" alt="Exercism profile of flrntvl" height="20"></a>
+&nbsp;
 <a href="https://www.codewars.com/users/flrntvl"><img src="https://www.codewars.com/users/flrntvl/badges/small" alt="Codewars profile of flrntvl" height="20"></a>
 &nbsp;
 <a href="https://www.hackerrank.com/profile/flrntvl"><img src="https://img.shields.io/badge/HackerRank-flrntvl-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank profile of flrntvl" height="20"></a>
